@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/rakshitsharma4/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0090-subsets-ii](https://github.com/rakshitsharma4/DSA/tree/master/0090-subsets-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rakshitsharma4/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0189-rotate-array](https://github.com/rakshitsharma4/DSA/tree/master/0189-rotate-array) |
 | [0410-split-array-largest-sum](https://github.com/rakshitsharma4/DSA/tree/master/0410-split-array-largest-sum) |
 | [0485-max-consecutive-ones](https://github.com/rakshitsharma4/DSA/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/rakshitsharma4/DSA/tree/master/0704-binary-search) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/rakshitsharma4/DSA/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/rakshitsharma4/DSA/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/rakshitsharma4/DSA/tree/master/0189-rotate-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rakshitsharma4/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## String
 |  |
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/rakshitsharma4/DSA/tree/master/0050-powx-n) |
+| [0189-rotate-array](https://github.com/rakshitsharma4/DSA/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/rakshitsharma4/DSA/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
