@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/rakshitsharma4/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/rakshitsharma4/DSA/tree/master/0035-search-insert-position) |
 | [0046-permutations](https://github.com/rakshitsharma4/DSA/tree/master/0046-permutations) |
+| [0053-maximum-subarray](https://github.com/rakshitsharma4/DSA/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/rakshitsharma4/DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/rakshitsharma4/DSA/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/rakshitsharma4/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/rakshitsharma4/DSA/tree/master/0053-maximum-subarray) |
 | [0410-split-array-largest-sum](https://github.com/rakshitsharma4/DSA/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/rakshitsharma4/DSA/tree/master/0509-fibonacci-number) |
 ## Memoization
@@ -151,4 +153,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/rakshitsharma4/DSA/tree/master/0287-find-the-duplicate-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/rakshitsharma4/DSA/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
